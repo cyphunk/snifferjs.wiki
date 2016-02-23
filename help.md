@@ -1,6 +1,6 @@
 ## User permissions
 
-See 
+The application requires access to the network device. This normally requires root permission. So the easiest way to run it is to execute as root. When doing this the app will lower it's priviledges once the network capture part of the code is running. However, there are other ways of providing permission to only the network interface without root though they are not strait forward.
 
 ### Linux
 
